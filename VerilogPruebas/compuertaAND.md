@@ -1,4 +1,4 @@
-#Compueta AND
+# Compueta AND
 Este es un ejemplo de como se crea una comuerta AND
 
 ```verilog
