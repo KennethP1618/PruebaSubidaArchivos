@@ -1,5 +1,5 @@
 # Compuerta OR
-
+Este es un ejemplo de como se crea una compuerta OR
 ```verilog
 module compuerta_or(
 	input a,
