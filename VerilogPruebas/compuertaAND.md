@@ -1,4 +1,7 @@
 #Compueta AND
+Este es un ejemplo de como se crea una comuerta AND
+
+```verilog
 module compuerta_and(
 	input a,
 	input b,
@@ -24,3 +27,4 @@ module tb;
     $finish;
   end
 endmodule
+```
