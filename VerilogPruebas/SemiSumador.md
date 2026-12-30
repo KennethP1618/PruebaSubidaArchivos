@@ -4,7 +4,7 @@ Nota: Para sumar en binario:
 - 0 + 0 = 0
 - 1 + 0 = 1
 - 0 + 1 = 1
-- 1 + 1 = 0, y en acarreo llevo 1, esa 10
+- 1 + 1 = 0, y en acarreo llevo 1, osea 10
 
 ## design.sv
 ```verilog
